@@ -1,8 +1,7 @@
+import { PagePlaceholder } from '../components/ui/PagePlaceholder';
 
 export const NewMusic = () => {
   return (
-    <div className='text-center h-200 pt-20'>
-        New releases
-    </div>
-  )
-}
+    <PagePlaceholder title="Новинки" description="Скоро здесь появятся новые релизы и обзоры." />
+  );
+};

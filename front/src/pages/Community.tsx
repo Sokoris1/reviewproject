@@ -1,7 +1,10 @@
+import { PagePlaceholder } from '../components/ui/PagePlaceholder';
+
 export const Community = () => {
   return (
-    <div className='text-center h-200 pt-20'>
-        Community discuss
-    </div>
-  )
-}
+    <PagePlaceholder
+      title="Обсуждения"
+      description="Скоро здесь появится раздел для обсуждения музыки."
+    />
+  );
+};

@@ -1,9 +1,21 @@
+import { PageShell } from '../components/ui/PageShell';
+
 export const Contacts = () => {
   return (
-    <>
-    <div className='text-center h-200 pt-20'>
-      <div>Our</div>
-      <div>contacts</div></div>
-    </>
-  )
-}
+    <PageShell title="Контакты" intro="Есть вопрос, идея или предложение? Напишите нам.">
+      <p>
+        Почта:{' '}
+        <a
+          href="mailto:hello@harmonix.local"
+          className="font-medium text-[#8400FF] underline-offset-4 hover:underline"
+        >
+          hello@harmonix.local
+        </a>
+      </p>
+      <p>
+        Это демонстрационный адрес учебного проекта. Мы не собираем обращения и не используем
+        реальные контактные данные.
+      </p>
+    </PageShell>
+  );
+};

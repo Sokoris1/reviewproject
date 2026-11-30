@@ -1,12 +1,5 @@
-import { MusicReviews } from "../components/MusicReviews"
+import { MusicReviews } from '../components/reviews/MusicReviews';
 
 export const Reviews = () => {
-  return (
-    <>
-      <div className='pt-20'>
-            <MusicReviews></MusicReviews>
-
-      </div>
-    </>
-  )
-}
+  return <MusicReviews />;
+};
